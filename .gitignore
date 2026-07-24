@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+output/*.jpg
+output/*.jpeg
+output/*.png
+output/real_samples/
+output/gui_*.png
+!output/01_all_shapes_result.png
+!output/08_packages_on_wood_result.png
+!output/gui_optimized_layout.png
